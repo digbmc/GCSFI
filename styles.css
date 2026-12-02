@@ -248,4 +248,5 @@ h2, .h2 {
 
 .tabulator .tabulator-footer .tabulator-page:disabled {
 	color: #1c1816!important;
-	opacity: 1;}
+	opacity: 1!important;
+}

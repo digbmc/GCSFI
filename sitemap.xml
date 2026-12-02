@@ -2,26 +2,30 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://digbmc.github.io/GCSFI/dataset-es.html</loc>
-    <lastmod>2026-12-02T21:52:54.653Z</lastmod>
+    <lastmod>2026-12-02T21:53:11.479Z</lastmod>
   </url>
   <url>
-    <loc>https://digbmc.github.io/GCSFI/index.html</loc>
-    <lastmod>2026-12-02T21:52:54.654Z</lastmod>
-  </url>
-  <url>
-    <loc>https://digbmc.github.io/GCSFI/contact.html</loc>
-    <lastmod>2026-12-02T21:52:54.653Z</lastmod>
-  </url>
-  <url>
-    <loc>https://digbmc.github.io/GCSFI/about-es.html</loc>
-    <lastmod>2026-12-02T21:52:54.653Z</lastmod>
+    <loc>https://digbmc.github.io/GCSFI/contact-es.html</loc>
+    <lastmod>2026-12-02T21:53:11.479Z</lastmod>
   </url>
   <url>
     <loc>https://digbmc.github.io/GCSFI/about.html</loc>
-    <lastmod>2026-12-02T21:52:54.653Z</lastmod>
+    <lastmod>2026-12-02T21:53:11.479Z</lastmod>
+  </url>
+  <url>
+    <loc>https://digbmc.github.io/GCSFI/about-es.html</loc>
+    <lastmod>2026-12-02T21:53:11.478Z</lastmod>
+  </url>
+  <url>
+    <loc>https://digbmc.github.io/GCSFI/contact.html</loc>
+    <lastmod>2026-12-02T21:53:11.479Z</lastmod>
+  </url>
+  <url>
+    <loc>https://digbmc.github.io/GCSFI/index.html</loc>
+    <lastmod>2026-12-02T21:53:11.479Z</lastmod>
   </url>
   <url>
     <loc>https://digbmc.github.io/GCSFI/dataset.html</loc>
-    <lastmod>2026-12-02T21:52:54.653Z</lastmod>
+    <lastmod>2026-12-02T21:53:11.479Z</lastmod>
   </url>
 </urlset>

@@ -245,3 +245,7 @@ h2, .h2 {
 .figure > figcaption:nth-child(2){
 	color: #1c1816;
 }
+
+.button.tabulator-page:disabled {
+	color: #1c1816;
+}

@@ -241,3 +241,7 @@ h2, .h2 {
 .lang-button-container {
    text-align: center;
 }
+
+.figure > figcaption:nth-child(2){
+	color: #1c1816;
+}

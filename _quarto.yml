@@ -31,6 +31,7 @@ website:
         text: About
     right: 
       - icon: github
+        image-alt: The github logo, which redirects to the Github repository for this site and project. 
         href: https://github.com/digbmc/GCSFI     
   
 format:

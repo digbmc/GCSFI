@@ -1,7 +1,7 @@
 ---
 title: "Cuentos Cortos del Caribe"
 ---
-<div class="lang-button-container"><a type="button" class="btn btn-primary" id="langswitch" href=index.qmd>Español</a></div>
+<div class="lang-button-container"><a type="button" class="btn btn-primary" id="langswitch" href=index.qmd>English</a></div>
 
 ![Una mapa de la Caribbean, con ubicaciones de publicación de cuentos cortos del archive en rojo.](resources/caribbeanmap2.svg){fig-alt="Una mapa de la Caribbean, con ubicaciones de publicación de cuentos cortos del archive en rojo."}
 

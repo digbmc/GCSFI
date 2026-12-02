@@ -31,8 +31,8 @@ website:
         text: About
     right: 
       - icon: github
-        aria-label: The github logo, which redirects to the Github repository for this site and project. 
         href: https://github.com/digbmc/GCSFI     
+        aria-label: Link to the Github repository for this site. 
   
 format:
   html:

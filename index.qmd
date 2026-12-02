@@ -15,5 +15,5 @@ Aliquam arcu eros, rhoncus porttitor nisl in, dapibus congue lorem. Nam eu justo
 <div class="button-container">
 <a type="button" class="btn btn-outline-primary" href=dataset.qmd>See the Dataset</a>
 
-<a type="button" class="btn btn-outline-primary" href="about.qmd">Read More</a>
+<a type="button" class="btn btn-outline-primary" href="about.qmd">Read More About the Project</a>
 </div>

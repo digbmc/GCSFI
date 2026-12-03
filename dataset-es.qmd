@@ -151,7 +151,7 @@ Cada columna puede ser usar a filtrar o ordenar los datos. When attempting to fi
         
         Esto determinacion de género fue hecho para hacer posible al análisis de datos de las personas que fue publicado en los publicaciónes incluydos, con el conocimeiento que no permite géneros más amplio, tampoco aborda la posibilidad de autores publicando con psueudónimos de un género differente que sus propios. 
         
-      Only one nationality was included for similar data analysis reasons, though many authors included in this dataset were multi-national in some way. The name of the associated country is listed in Spanish. 
+      Solo un nationalidad fue incluido en los datos para razónes similares, aunque hay varios autores que fue incluido en estos datos fueron multinacional en una manera. El nombre del país que relacionado con es publicado en español.
       </div>
     </div>
   </div>
@@ -163,7 +163,7 @@ Cada columna puede ser usar a filtrar o ordenar los datos. When attempting to fi
     </h2>
     <div id="collapsefour" class="accordion-collapse collapse" aria-labelledby="headingfour" data-bs-parent="#accordionExample" style="">
       <div class="accordion-body">
-       A brief plot summary including the main conflict of each story and expanding upon the listed themes. Plot descriptions are in Spanish. 
+       Un resumen corto que incluya el conflicto primero de cada cuento y abunde en las temas publicadas. Los resumenes son en Español. 
       </div>
     </div>
   </div>

@@ -32,13 +32,13 @@ Ut maximus lacus vitae augue commodo, id tristique augue tempus. Proin ultrices 
 
 <div class="team-member"><h3>Sammy</h3> Haverford class of ´29, Spanish major, Health Studies minor.</div>
 
-<div class="team-member"><h3>Lila Chanas</h3> Lila Chanas 28' es una estudiante de Bryn Mawr con especialización en español y ciencias políticas. Ella está agradecida de haber conseguido investigar la literatura actual del Caribe, un esfuerzo que considera increíblemente importante e integral para la diáspora de la literatura en español.</div>
+<div class="team-member"><h3>Lila Chanas</h3> Lila Chanas 28' is a student at Bryn Mawr College majoring in Spanish and Political Science. She is grateful de haber conseguido investigar the contemporary literature of the Caribbean, an effort she considers incredibly imporant and integral for the diaspora of spanish literature.</div>
 
 <div class="team-member"><h3>Isabel Hoffman</h3> Bryn Mawr class of ´27, Spanish and Religous Studies major.</div>
 
 <div class="team-member"><h3>Alessia Seijas Fuenmayor</h3> Bryn Mawr class of ´28, Spanish mayor, Posse houston 12 scholar.</div>
 
-<div class="team-member"><h3>Erica Yoon</h3> Erica Yoon es una estudiante universitaria en su cuarto año en Bryn Mawr College. Se especializa en Español. Antes de la universidad, vivía en Nueva York y tenía una pasantía de archivo con el Centro Cultural Cubano de Nueva York. Ahora trabaja con el West Philadelphia Alliance for Children (WePAC) para reabrir bibliotecas en las escuelas desatendidas del Oeste de Filadelfia. En marzo de 2021 presentó su ensayo, “Literary Trauma Theory in King’s The Shining and Dr. Sleep,” en la 42a Conferencia Internacional de la Fantástica en las Artes. </div>
+<div class="team-member"><h3>Erica Yoon</h3> Erica Yoon is a university student in their third year at Bryn Mawr College. They are a Spanish major. Before college, they lived in New York and had an archival internship with the Cuban Cultural Center of New York. Now, they work with the West Philadelphia Alliance for Children (WePAC) to reopen libraries in underfunded schools in West Philadelphia. In March of 2021 they presented thier paper, “Literary Trauma Theory in King’s The Shining and Dr. Sleep,” at the 42nd International Conference on the Fantastic in the Arts. </div>
 
 <div class="team-member"><h3>Lourdes Sankar</h3> Bryn Mawr class of ´27, Spanish and Political Science major.</div>
 

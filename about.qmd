@@ -1,7 +1,8 @@
 ---
 title: "About"
 ---
-
+<div class="lang-button-container"><a type="button" class="btn btn-primary" id="langswitch" href=about-es.qmd>Español</a></div>
+<br>
 <div class="about-button-container">
 <a type="button" class="btn btn-outline-primary" href="#Project">Project</a>
 <a type="button" class="btn btn-outline-primary" href="#Team">Team</a>

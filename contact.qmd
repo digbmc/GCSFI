@@ -1,5 +1,6 @@
 ---
 title: "Contact Us"
+lang: en
 format:
   html:
     anchor-sections: false

@@ -261,6 +261,7 @@ h2, .h2 {
 	}
 	.heading {
 		height: 50px;
+		font-size: 1rem;
 	}
 	.nav-footer {
 		height: 50px;

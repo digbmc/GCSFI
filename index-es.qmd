@@ -1,5 +1,6 @@
 ---
 title: "Cuentos Cortos del Caribe"
+lang: es
 ---
 <div class="lang-button-container"><a type="button" class="btn btn-primary" id="langswitch" href=index.qmd>English</a></div>
 <br>

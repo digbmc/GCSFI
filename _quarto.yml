@@ -14,20 +14,20 @@ website:
     background: "#426d58"
     left: 
       - text: About 
-        href: about.qmd
+        href: en/about.qmd
       - text: Contact 
-        href: contact.qmd 
+        href: en/contact.qmd 
   
   navbar:
     background: "#426d58"
     title: false 
     search: true 
     left:
-      - href: index.qmd
+      - href: en/index.qmd
         text: Home
-      - href: dataset.qmd
+      - href: en/dataset.qmd
         text: Dataset
-      - href: about.qmd
+      - href: en/about.qmd
         text: About
     right: 
       - icon: github

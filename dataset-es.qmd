@@ -1,5 +1,6 @@
 ---
 title: "GCSFI Datos Español"
+lang: es
 format:
   html:
     anchor-sections: false

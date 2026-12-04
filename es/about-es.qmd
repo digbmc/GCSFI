@@ -3,7 +3,7 @@ title: "Sobre el Proyecto"
 lang: es
 ---
 <br>
-<div class="lang-button-container"><a type="button" class="btn btn-primary" id="langswitch" href=about.qmd>English</a></div>
+<div class="lang-button-container"><a type="button" class="btn btn-primary" id="langswitch" href=en/about.qmd>English</a></div>
 
 <div class="about-button-container">
 <a type="button" class="btn btn-outline-primary" href="#Project">Proyecto</a>

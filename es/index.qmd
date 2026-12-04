@@ -5,7 +5,7 @@ lang: es
 <div class="lang-button-container"><a type="button" class="btn btn-primary" id="langswitch" href=/en/index.qmd>English</a></div>
 <br>
 
-![Una mapa de la Caribbean, con ubicaciones de publicación de cuentos cortos del archive en rojo.](resources/caribbeanmap2.svg){fig-alt="Una mapa de la Caribbean, con ubicaciones de publicación de cuentos cortos del archive en rojo."}
+![Una mapa de la Caribbean, con ubicaciones de publicación de cuentos cortos del archive en rojo.](../resources/caribbeanmap2.svg){fig-alt="Una mapa de la Caribbean, con ubicaciones de publicación de cuentos cortos del archive en rojo."}
 
 TESTING QUARTO PUBLISH ACTION!
 

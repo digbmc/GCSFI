@@ -2,7 +2,7 @@
 title: "Caribbean Short Fiction"
 lang: en
 ---
-<div class="lang-button-container"><a type="button" class="btn btn-primary" id="langswitch" href=es/index-es.qmd>Español</a></div>
+<div class="lang-button-container"><a type="button" class="btn btn-primary" id="langswitch" href=es/index.qmd>Español</a></div>
 <br>
 
 ![A map of the Caribbean, with publication locations of short stories in the archive highlighted red.](resources/caribbeanmap2.svg){fig-alt="Map of the Caribbean, with Cuba, the Dominican Rebublic, Hondorus, Puerto Rico, and Venezeula in red, and the other countries in yellow. The map is stylized using halftone to give the effect of a printed magazine."}

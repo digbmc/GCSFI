@@ -5,7 +5,7 @@ format:
   html:
     anchor-sections: false
 ---
-<div class="lang-button-container"><a type="button" class="btn btn-primary" id="langswitch" href=en/dataset.qmd>English</a></div>
+<div class="lang-button-container"><a type="button" class="btn btn-primary" id="langswitch" href=/en/dataset.qmd>English</a></div>
 <br><br>
 <link href="https://unpkg.com/tabulator-tables@6.3.0/dist/css/tabulator.min.css" rel="stylesheet">
 <script src="https://unpkg.com/tabulator-tables@6.3.0/dist/js/tabulator.min.js"></script>

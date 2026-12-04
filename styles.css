@@ -258,6 +258,8 @@ h2, .h2 {
 @media(max-width: 600px){
 	h1 { 
 		font-size: 2.5rem;
+	}
+	.heading {
 		height: 50px;
 	}
 	.nav-footer {

@@ -82,7 +82,7 @@ columnWidths: {
 );
 ```
 
-:::{#my-table style="width: 1200px; height: 2000px; align: center;"} 
+:::{#my-table style="width: 80vw; height: 2000px; align: center;"} 
 :::
 <br>
 

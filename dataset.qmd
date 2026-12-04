@@ -1,5 +1,6 @@
 ---
 title: "GCSFI Dataset English"
+lang: en
 format:
   html:
     anchor-sections: false

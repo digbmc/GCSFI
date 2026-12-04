@@ -260,7 +260,7 @@ h2, .h2 {
 		max-height: 100px;
 		font-size: 1rem;
 		margin-top: 0rem;
-   		margin-bottom: 1rem;
+   		margin-bottom: 1.5rem;
     	padding: 1rem;
 	}
 	.heading > h1:nth-child(2){

@@ -255,10 +255,8 @@ h2, .h2 {
 	color: #b21f24!important; 
 }
 
-@media (max-width: 600px) {
+@media(max-width: 600px){
 	h1 { 
   font-size: 2.5rem;}
-}
-
 }
 	

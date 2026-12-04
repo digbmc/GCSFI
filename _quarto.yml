@@ -30,6 +30,10 @@ website:
       - href: en/about.qmd
         text: About
     right: 
+      - href: /en/index.qmd
+        text: English 
+      - href: /es/index.qmd
+        text: Español
       - icon: github
         href: https://github.com/digbmc/GCSFI     
         aria-label: Link to the Github repository for this site. 

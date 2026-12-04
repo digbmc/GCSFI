@@ -261,7 +261,7 @@ h2, .h2 {
 		font-size: 1rem;
 		margin-top: 0px;
     	margin-bottom: 2rem;
-   	 	padding: 0.5rem;
+   	 	padding: 1rem;
 	}
 	.heading > h1:nth-child(2){
 		font-size: 1.2rem;

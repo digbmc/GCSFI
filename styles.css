@@ -259,6 +259,9 @@ h2, .h2 {
 	.heading {
 		max-height: 100px;
 		font-size: 1rem;
+		margin-top: 0rem;
+   		margin-bottom: 2rem;
+    	padding: 1rem;
 	}
 	.heading > h1:nth-child(2){
 		font-size: 1.2rem;
@@ -269,7 +272,7 @@ h2, .h2 {
   		padding: 0px;
   		margin-right: 0rem;
 		margin-top: 0rem;
-		margin-bottom: 0rem;
+		margin-bottom: 1rem;
  		margin-left: 1rem;
   		scale: 1;
 }

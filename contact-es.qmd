@@ -1,5 +1,6 @@
 ---
 title: "Para conacto con nosotros"
+lang: es
 format:
   html:
     anchor-sections: false

@@ -18,7 +18,7 @@ Ut maximus lacus vitae augue commodo, id tristique augue tempus. Proin ultrices 
 
 <section id="Team">
     <h1>Team</h1>
-<div class="team-member"><h3>Name</h3> Aliquam porta maximus lobortis. Quisque faucibus est id eros vestibulum varius. Pellentesque hendrerit tellus quis tortor luctus placerat. </div>
+<div class="team-member"><h3>Name</h3> Josué Chávez is Visiting Assistant Professor of Spanish at Bryn Mawr College. He earned his PhD in Spanish and Portuguese from the University of Pennsylvania. His research studies the relationship between literature, visual culture and socio-political transitions in Central America and the Caribbean in a global context. </div>
 <div class="team-member"><h3>Name</h3> Praesent eget neque eget ante pretium accumsan ut id tortor. Mauris et arcu ut nulla malesuada tincidunt ac vel ipsum. Donec mauris mauris, lobortis ac tortor sed, sollicitudin volutpat justo. </div>
 <div class="team-member"><h3>Name</h3>Morbi ut lacus dolor. Nullam sodales, orci quis semper condimentum, leo lacus finibus mi, id laoreet nisi lorem viverra quam.</div>
 </section>

@@ -5,6 +5,8 @@ format:
   html:
     anchor-sections: false
 ---
+<div class="lang-button-container"><a type="button" class="btn btn-primary" id="langswitch" href=/en/contact.qmd>English</a></div>
+
 ```{=html}
 <iframe src="https://docs.google.com/forms/d/e/1FAIpQLScUQwF8nz7wrycg3aj54hxY3MVnEgKSA8tuc6UgTDbFghMgqA/viewform?embedded=true" width="100%" height="500" frameborder="0" marginheight="0" marginwidth="0" >Loading…</iframe>
 

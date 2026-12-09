@@ -10,6 +10,6 @@ format:
 
 <br><br>
 <div class="button-container">
-<a type="button" class="btn btn-primary" href="https://docs.google.com/forms/d/e/1FAIpQLSdYselXAPjfxd6hCA-wi_5Ij1o38ZHs4IBrXsS-6pBFb7LdTw/viewform?usp=header">Open in another tab</a>
+<a type="button" class="btn btn-primary" href="https://docs.google.com/forms/d/e/1FAIpQLScUQwF8nz7wrycg3aj54hxY3MVnEgKSA8tuc6UgTDbFghMgqA/viewform?usp=dialog">Open in another tab</a>
 </div>
 ```

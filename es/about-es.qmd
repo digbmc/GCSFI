@@ -12,16 +12,20 @@ lang: es
 </div>
 
 <section id="Project"> 
-    <h1>Proyecto</h1>
-    <p> Lorem ipsum dolor sit amet, consectetur adipiscing elit. Phasellus ut tortor vitae ante sollicitudin interdum ac nec libero. Cras nec fermentum mi. Maecenas in pharetra libero. Donec sit amet aliquam leo. Etiam sed ante volutpat, laoreet ex vitae, scelerisque sem. Quisque et congue nibh, ut semper purus. Quisque et metus in elit accumsan malesuada et et enim. Nam eleifend nisl eget vulputate finibus. Morbi porttitor id nisi ut fermentum. Maecenas sit amet nisi varius, sollicitudin est ac, varius lacus. In semper fringilla ligula.
+    <h1>Sobre el proceso</h1>
+    <p> El conjunto de datos no es exhaustivo. Se trata de un proyecto en curso que comenzó como una colaboración desarrollada en colaboración con los alumnos matriculados en la clase de SPAN B305: «El relato corto en la cuenca del Caribe», impartida en el Departamento de Español de Bryn Mawr College en otoño 2026. Por lo tanto, el conjunto de datos está limitado por el tiempo y los recursos disponibles. El objetivo a largo plazo es que el Índice siga creciendo con futuras ediciones del seminario y con el apoyo de asistentes de investigación cuando sea posible. El Índice también agradece las aportaciones del público. Si deseas contribuir al conjunto de datos o colaborar con el proyecto, consulta nuestra página de contacto.</p>   
 
-Ut maximus lacus vitae augue commodo, id tristique augue tempus. Proin ultrices vestibulum sollicitudin. Praesent malesuada, risus quis congue sagittis, odio enim rhoncus nisi, eu cursus mauris nunc at dui. Pellentesque consequat, velit vitae euismod bibendum, arcu enim ultricies libero, non volutpat lacus nibh eu erat. Nam ultricies eu leo a viverra. Phasellus interdum libero eget lectus mattis, in dignissim ante mollis. Praesent finibus eros leo. Pellentesque pulvinar lectus non mi interdum blandit.</p>
+<p>Como ejercicio pedagógico, el Índice tiene como objetivo ofrecer a los estudiantes la oportunidad de realizar investigaciones archivísticas colaborativas relacionadas con la historia literaria del mundo hispanohablante, a la vez que simultáneamente desarrollan competencias bilingües relacionadas con la curación, la gestión y la visualización de datos.</p>   
+
+<p>El conjunto de datos procede de archivos digitalizados dispersos y facsímiles de obras literarias procedentes de diversas fuentes. Las fuentes digitalizadas han sido creadas y gestionadas por diversos actores, entre los que se incluyen a investigadores universitarios, archivos estatales y fundaciones sin ánimo de lucro. Así, el Índice reúne una variedad de fuentes relacionadas con la historia del relato corto en el Caribe hispano. Por ello, el conjunto de datos no pretende ser exhaustivo, sino que está limitado por la disponibilidad de archivos digitalizados.</p> 
+
+<p>En cuanto al proceso de creación del Índice, el director del proyecto, el Dr. Josué Chávez, actualmente Profesor Asistente Visitante de Español en Bryn Mawr College, desarrolló el diseño del conjunto de datos con el apoyo de Dr. Alice McGrath, Especialista Sénior en Investigación Digital del Bryn Mawr College. El conjunto de datos se diseñó con tres objetivos en mente: i) familiarizar a los estudiantes con las prácticas de metadatos utilizadas en los catálogos bibliotecarios; ii) perfeccionar las habilidades de lectura atenta relacionadas con la identificación de atributos formales como la diégesis, los anacronismos y la trama, y iii) reforzar la producción y la comprensión del español. Al mismo tiempo, esperamos que el conjunto de datos contenga información suficiente para apoyar la investigación de la literatura caribeña hispanohablante, tanto cualitativa como cuantitativa. </p>
 </section>
 
 
 <section id="Team">
     <h1>Equipo</h1>
-<div class="team-member"><h3>Josue Chavez</h3> Aliquam porta maximus lobortis. Quisque faucibus est id eros vestibulum varius. Pellentesque hendrerit tellus quis tortor luctus placerat. </div>
+<div class="team-member"><h3>Josue Chavez</h3> Josué Chávez es Profesor Visitante Asistente de Español en Bryn Mawr College. Completó su doctorado en Estudios Hispánicos en la Universidad de Pennsylvania. </div>
 
 <div class="team-member"><h3>Alice McGrath</h3> Praesent eget neque eget ante pretium accumsan ut id tortor. Mauris et arcu ut nulla malesuada tincidunt ac vel ipsum. Donec mauris mauris, lobortis ac tortor sed, sollicitudin volutpat justo. </div>
 
@@ -49,6 +53,25 @@ Ut maximus lacus vitae augue commodo, id tristique augue tempus. Proin ultrices 
 
 <section id="Sources">
     <h1>Fuentes</h1>
-    Praesent aliquet eleifend neque eu fringilla. Vestibulum leo augue, varius et tortor quis, sollicitudin pulvinar sem. Morbi sit amet purus nec justo ullamcorper convallis. Suspendisse ultricies libero risus, sed suscipit risus venenatis eu. Vivamus pulvinar gravida nibh, eu elementum sapien aliquet in. Sed sit amet erat dui. Etiam nec turpis interdum, pellentesque lacus ut, commodo arcu. Duis sagittis pretium vehicula. Mauris tristique dui quis libero malesuada mollis. Vivamus gravida nibh non scelerisque placerat. Pellentesque aliquam nisl nunc, in laoreet diam varius quis. Aenean commodo purus quam, vitae ultricies quam convallis eu. Nam vel posuere massa. 
+
+*Casa de Las Américas* (1960-1966), editada por Haydée SantaMaría. Cuban Periodicals, De Gruyter BRILL, 2021.  
+
+*Ámbito* (1934-1937), editada por Luis Adam Nazario y Rafael Arrillaga. La Colección Puertorriqueña, 2018, issuu.com/coleccionpuertorriquena/stacks/b32e9234a2444a2d94329b90a5e09850?ps=28 
+
+*Esfinge : Revista de altas letras* (1916), editada por Froylán Turcios. Alicante : Biblioteca Virtual Miguel de Cervantes, 2015, cervantesvirtual.com/nd/ark:/59851/bmcbk377 
+
+*Hélices* (1950-1953), editada por Ernesto Sánches Ortiz et al. La Colección Puertorriqueña, 2020,issuu.com/coleccionpuertorriquena/stacks/e10cda46476e400b89ee378dbe1c116b?ps=28  
+
+*Revista Ariel* (1966), editada por Medardo Mejía. Alicante : Biblioteca Virtual Miguel de Cervantes, 2018, cervantesvirtual.com/nd/ark:/59851/bmc0923925 
+
+*Revista Cantaclaro* (1950). Edición facsímil, editada por Roger Vilain y Diego Rojas Ajmad. Mérida: Universidad de los Andes. Instituto de Investigaciones Literarias Gonzalo Picón Febres. El Número Yo Ediciones. 2023, archive.org/details/revista-cantaclaro 
+
+*Revista Válvula* (1928) : Edición Facsimilar, editada por Roger Vilain y Diego Rojas Ajmad. 1st ed., Ediciones Actual : Universidad de Los Andes, Dirección General de Cultura y Extensión, 2011, archive.org/details/revista-valvula.-1928-literatura-venezolana 
+
+*Testimonio: Revista de arte y letras* (1964), editada por Lupo Hernández Rueda. Colecciones Digitales Hemeroteca, Archivo General de la Nación, Accessed December 2026, colecciones.agn.gob.do/opac/ficha.php?informatico=00208310PI&idpag=1152221577&codopac=OP003&presenta=normaimg 
+
+*Vórtice: Letras, Artes y Ciencias* (1927), editada por Emilio R. Delgado. La Colección Puertorriqueña, 2020, issuu.com/coleccionpuertorriquena/stacks/a472429a6d874685bd2a46d3c50726d3?ps=28 
+
+ 
 
 </section>

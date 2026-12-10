@@ -12,7 +12,7 @@ lang: es
 </div>
 
 <section id="Project"> 
-    <h1>Sobre el proceso</h1>
+    
     <p> El conjunto de datos no es exhaustivo. Se trata de un proyecto en curso que comenzó como una colaboración desarrollada en colaboración con los alumnos matriculados en la clase de SPAN B305: «El relato corto en la cuenca del Caribe», impartida en el Departamento de Español de Bryn Mawr College en otoño 2026. Por lo tanto, el conjunto de datos está limitado por el tiempo y los recursos disponibles. El objetivo a largo plazo es que el Índice siga creciendo con futuras ediciones del seminario y con el apoyo de asistentes de investigación cuando sea posible. El Índice también agradece las aportaciones del público. Si deseas contribuir al conjunto de datos o colaborar con el proyecto, consulta nuestra página de contacto.</p>   
 
 <p>Como ejercicio pedagógico, el Índice tiene como objetivo ofrecer a los estudiantes la oportunidad de realizar investigaciones archivísticas colaborativas relacionadas con la historia literaria del mundo hispanohablante, a la vez que simultáneamente desarrollan competencias bilingües relacionadas con la curación, la gestión y la visualización de datos.</p>   

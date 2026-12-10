@@ -5,14 +5,5 @@ lang: en
 <div class="lang-button-container"><a type="button" class="btn btn-primary" id="langswitch" href=es/index.qmd>Español</a></div>
 <br>
 
-![*A map of the Caribbean, with publication locations of short stories in the archive highlighted red.*](resources/caribbeanmap2.svg){fig-alt="Map of the Caribbean, with Cuba, the Dominican Rebublic, Hondorus, Puerto Rico, and Venezeula in red, and the other countries in yellow. The map is stylized using halftone to give the effect of a printed magazine."}
-
-The **Greater Caribbean Short Fiction Index** is a descriptive metadata project that tracks the presence of short stories across 20th-century literary magazines published in Cuba, Dominican Republic, Honduras, Puerto Rico and Venezuela. By making these materials more discoverable to researchers, students, and enthusiasts, the project aims to increase visibility of the history and trajectory of the short story as a literary and material form in the Spanish-speaking Caribbean Basin, a region that runs from the north in the Greater Antilles (Cuba, Dominican Republic and Puerto Rico), to the west along the Yucatán Peninsula, through the Central American isthmus, and culminating east towards the Caribbean coasts of Colombia and Venezuela. 
-
-The Index includes bibliographic metadata about the periodical, issue, and story as well as information about author identity such as gender, nationality, and VIAF or Wikidata ID (if known). In addition, the Index registers brief plot summaries, as well as attributes related to literary form, such as diegetic levels and the relationship between story time and narrative time, and thematic keywords for each story. All metadata is curated and reviewed by the project team. We hope the dataset can encourage further study into the short story in the Caribbean Basin, be it through data visualizations, greater awareness about its tropes and practitioners, or inclusion of the texts in syllabi and reading lists.  
-
-<div class="button-container">
-<a type="button" class="btn btn-outline-primary" href=en/dataset.qmd>See the Dataset</a>
-
-<a type="button" class="btn btn-outline-primary" href=en/about.qmd>Read More About the Project</a>
-</div>
+<div class="lang-button-container"><a type="button" class="btn btn-primary" id="langswitch" href=en/index.qmd>English</a></div>
+<br>

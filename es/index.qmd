@@ -1,5 +1,5 @@
 ---
-title: "Cuentos Cortos del Caribe"
+title: "Cuentos cortos de la cuenca del Caribe hispano"
 lang: es
 ---
 <div class="lang-button-container"><a type="button" class="btn btn-primary" id="langswitch" href=/en/index.qmd>English</a></div>

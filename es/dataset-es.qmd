@@ -101,16 +101,16 @@ html`<div id='button-container'>
 
 ## Como Usar
 
-Estos son datos bilingües. Las entradas están en español cuando es posible, pero hay algunas en inglés. Estos son: 
+El conjunto de datos del Índice es bilingüe, pero le da prioridad al español debido a las metas pedagógicas del proyecto. Las mayoría de las entradas están en español, pero hay algunas en inglés, incluyendo a: 
 
-* La columna "Published in", porque las ubicaciones están formateadas como Library of Congress Subject Headings, que están en inglés. 
-* Las columnas de "Diagetic Level" y "Anachronisms", usan términos en inglés.
+* La columna "Published in", porque las ubicaciones siguen el formato de los Términos de materia de la Biblioteca del Congreso de los Estados Unidos (Library of Congress Subject Headings), las cuales están disponibles en inglés. 
+* Las columnas de "Diagetic Level" y "Anachronisms", usan términos en inglés, ya que siguen un precedente existente en las humanidades digitales. Para más información sobre estas categorias, revise: Ketschik, N., Krautter, B., Murr, S. & Zimmermann, Y., (2021) “On the Theory of Narrative Levels and Their Annotation in the Digital Context”, Journal of Cultural Analytics 6(4). https://doi.org/10.22148/001c.30700.
 
-Las entradas que puedes ver en la tabla encima de esto son de un conjunto de datos más largo. Puedes ver esto archivo descargando los datos completos. Columnas especificas fue excluido del version de sito web para aliviar la processa de leyendo. 
+En esta página se puede ver el conjunto de datos de forma limitada. Ciertas columnas fueron excluidas para facilitar su lectura en esta ventana. Para leer las descripciones de las tramas, el usuario debe alargar la casilla apropriada. 
 
-Sí quieras a ver los datos especificos, acceder a los enlaces de VIAF o wikidata, o acceder a los metadatos addicionales de los fuentes, puede descargar el archivo CSV completo. 
+Para trabajar con el conjunto de datos completo, por ejemplo, para ver  enlaces de VIAF o Wikidata, o metadatos adicionales de las fuentes, recomendamos descargarlo. Si se descarga, pedimos que se tome en cuenta el hecho que este conjunto de datos es un trabajo en proceso. La versión del conjunto de datos se registra en el titulo del archivo al descargarlo. 
 
-Cada columna puede ser usar a filtrar o ordenar los datos. When attempting to filter data, pay attention to the langauge of the column as well as the spelling, capitalization, and any accents. 
+En esta ventana, cada columna puede usarse para filtrar o ordenar los datos. Si se intenta filtrar los datos, hay que prestarle atención al idioma de la columna, así como a la ortografía, el uso de mayúsculas y los acentos.
 
 ## Las Columnas 
 
@@ -124,7 +124,7 @@ Cada columna puede ser usar a filtrar o ordenar los datos. When attempting to fi
     </h2>
     <div id="collapseOne" class="accordion-collapse collapse show" aria-labelledby="headingOne" data-bs-parent="#accordionExample" style="">
       <div class="accordion-body">
-        El título de la publicación en la que aparece el cuento corto listado. Los publicaciónes que fue usado en esto proyecto son Esfinge, Ámbito, Revista Ariel, Válvula, Cantaclaro, Hélices, Vórtice, Casa de las Américas, y Testimonio. El nombre del publicación es usualmente en español. 
+        El título de la publicación en la que aparece el cuento corto listado. Las publicaciónes que sirvieron como fuentes para este proyecto son: Esfinge, Ámbito, Revista Ariel, Válvula, Cantaclaro, Hélices, Vórtice, Casa de las Américas, y Testimonio. El nombre de todas las publicaciones está en español. 
       </div>
     </div>
   </div>
@@ -136,7 +136,7 @@ Cada columna puede ser usar a filtrar o ordenar los datos. When attempting to fi
     </h2>
     <div id="collapseTwo" class="accordion-collapse collapse" aria-labelledby="headingTwo" data-bs-parent="#accordionExample" style="">
       <div class="accordion-body">
-      El nombre del autor visible corresponde al nombre como aparece en la publicación. Los datos completos contene tambien un indentidad del autor estandarizada cuando es disponible, que fue sacado de VIAF o Wikidata. Hay autores en estos datos que no tienen un indentidad estandarizada, y como resultado, no el nombre del autor estandarizado ne es visible en la tabla.  
+      El nombre del autor visible corresponde al nombre como aparece en la publicación. El conjunto de datos completo contiene también una identidad del autor estandarizada cuando es disponible, identificada por entradass metabibliográficas en VIAF o Wikidata. Hay autores en estos datos que no tienen un identidad estandarizada, y como resultado, el nombre del autor estandarizado ne es visible en la tabla.  
       </div>
     </div>
   </div>
@@ -148,11 +148,11 @@ Cada columna puede ser usar a filtrar o ordenar los datos. When attempting to fi
     </h2>
     <div id="collapseThree" class="accordion-collapse collapse" aria-labelledby="headingThree" data-bs-parent="#accordionExample" style="">
       <div class="accordion-body">
-       La nationalidad y el género fueron determinados del identidad del autor estandarizada, como fue disponible. Para los autores sin un entrada de VIAF o Wikidata, la nationalidad fue dejado blanco, y un género fue determinado basado en el nombre del autor fue incluido. 
+       La nationalidad y el género fueron determinados mediante entradas de VIAF o Wikidata, cuando es posible. Para autores sin una entrada de VIAF o Wikidata, la nacionalidad fue dejado blanco, pero, el género fue determinado a base del nombre del autor. 
         
-        Esto determinacion de género fue hecho para hacer posible al análisis de datos de las personas que fue publicado en los publicaciónes incluydos, con el conocimeiento que no permite géneros más amplio, tampoco aborda la posibilidad de autores publicando con psueudónimos de un género differente que sus propios. 
+        Esta determinacion del género hace posible el análisis de datos de los autores que fueron publicadas en las revistas. Se debe tener en cuenta que está determinación no aborda la diversidad de la identidad de género, tampoco la posibilidad de que algún autor haya publicado cuentos bajo un pseudónimo que sugiera un género differente al propio. 
         
-      Solo un nationalidad fue incluido en los datos para razónes similares, aunque hay varios autores que fue incluido en estos datos fueron multinacional en una manera. El nombre del país que relacionado con es publicado en español.
+      Solo una nacionalidad fue incluida en los datos por razónes similares, aunque hay varios autores en el conjunto que tenían mas de una nacionalidad. En estos casos, asociamos al autor con el país hispanohablante en el que circulaban sus relatos mediante la revista.
       </div>
     </div>
   </div>
@@ -164,7 +164,7 @@ Cada columna puede ser usar a filtrar o ordenar los datos. When attempting to fi
     </h2>
     <div id="collapsefour" class="accordion-collapse collapse" aria-labelledby="headingfour" data-bs-parent="#accordionExample" style="">
       <div class="accordion-body">
-       Un resumen corto que incluya el conflicto primero de cada cuento y abunde en las temas publicadas. Los resumenes son en Español. 
+       Un resumen corto de la trama que describe el conflicto principal de cada relato y su resolución. Los resumenes fueron escritos por los estudiantes matriculados en el curso y están en español. 
       </div>
     </div>
   </div>
@@ -176,7 +176,7 @@ Cada columna puede ser usar a filtrar o ordenar los datos. When attempting to fi
     </h2>
     <div id="collapsefive" class="accordion-collapse collapse" aria-labelledby="headingfive" data-bs-parent="#accordionExample" style="">
       <div class="accordion-body">
-      Dos a quatro palabras claves que describen las temas importantes del cuento, eligó a una lista predefinido. Es posible que haya una palabra clave más especifico que use, pero las palabras que se usaron fue eligido para su relevencia entre los cuentos y la frequencia con que aparecieron en el processo de colleción de los datos. 
+      Dos a cuatro palabras claves que describen algunos temas relevantes al cuento. Los catalogadores de los relatos escogieron las palabras claves más relevantes a partir de una lista predeterminada por el Jefe del Proyecto. Es posible que hayan temas más especificos para cada cuento. Sin embargo, estas palabras claves fueron escogidas debido a la frequencia en que surgieron en el processo de colleción de los datos. 
       </div>
     </div>
   </div>

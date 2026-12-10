@@ -1,5 +1,5 @@
 ---
-title: "Para conacto con nosotros"
+title: "Contáctanos"
 lang: es
 format:
   html:

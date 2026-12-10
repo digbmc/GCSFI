@@ -25,13 +25,13 @@ lang: es
 
 <section id="Team">
     <h1>Equipo</h1>
-<div class="team-member"><h3>Josue Chavez</h3> Josué Chávez es Profesor Visitante Asistente de Español en Bryn Mawr College. Completó su doctorado en Estudios Hispánicos en la Universidad de Pennsylvania. </div>
+<div class="team-member"><h3>Josue Chavez</h3> Josué Chávez es Jefe del Proyecto GCSFI. Es Profesor Asistente Visitante de Español en Bryn Mawr College. Completó su doctorado en Estudios Hispánicos en la Universidad de Pennsylvania. Investiga la relación entre forma literaraia y transiciones sociohistoricas en Centroamérica y el Caribe en un contexto global. </div>
 
-<div class="team-member"><h3>Alice McGrath</h3> Praesent eget neque eget ante pretium accumsan ut id tortor. Mauris et arcu ut nulla malesuada tincidunt ac vel ipsum. Donec mauris mauris, lobortis ac tortor sed, sollicitudin volutpat justo. </div>
+<div class="team-member"><h3>Alice McGrath</h3> Jefa técnica. </div>
 
-<div class="team-member"><h3>Tallulah Stone</h3>Morbi ut lacus dolor. Nullam sodales, orci quis semper condimentum, leo lacus finibus mi, id laoreet nisi lorem viverra quam.</div>
+<div class="team-member"><h3>Tallulah Stone</h3>Asistente de investigación digital.</div>
 
-<div class="team-member"><h3>Annika Bergstrom</h3>Morbi ut lacus dolor. Nullam sodales, orci quis semper condimentum, leo lacus finibus mi, id laoreet nisi lorem viverra quam.</div>
+<div class="team-member"><h3>Annika Bergstrom</h3>Gerente y programadora. </div>
 
 <div class="team-member"><h3>Lila Chanas</h3> Lila Chanas 28' es una estudiante de Bryn Mawr con especialización en español y ciencias políticas. Ella está agradecida de haber conseguido investigar la literatura actual del Caribe, un esfuerzo que considera increíblemente importante e integral para la diáspora de la literatura en español.</div>
 

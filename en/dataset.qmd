@@ -105,7 +105,7 @@ html`<div id='button-container'>
 This is a bilingual dataset. Entries are in Spanish as much as is possible, though some are in English. These are: 
 
 * The "Published in" column, for which locations are formatted as Library of Congress Subject Headings, and are thus in English. 
-* The "Diagetic Level" and "Anachronisms" columns, which use the English terms for these literary devices.
+* The "Diagetic Level" and "Anachronisms" columns, which use the English terms for these literary devices. For more on these two categories, see Ketschik, N., Krautter, B., Murr, S. & Zimmermann, Y., (2021) “On the Theory of Narrative Levels and Their Annotation in the Digital Context”, Journal of Cultural Analytics 6(4). https://doi.org/10.22148/001c.30700.
 
 The dataset depicted in the above viewer is generated from a larger file, which can be viewed by downloading the full data. Certain columns were excluded from the web version of this dataset for ease of use and veiwing. If you are interested in viewing the month and day of publication, accessing the Wikidata or VIAF URL for each author, or accessing additional metadata from each source used, you can do so by downloading the full data CSV. 
 

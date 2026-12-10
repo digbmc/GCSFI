@@ -88,7 +88,7 @@ columnWidths: {
 ```{ojs}
 //| echo: false
 html`<div id='button-container2'>
-  <button id="download-raw"><i class="fas fa-download"></i></i> Descargar Conjunto de datos Completo</button>
+  <button id="download-raw"><i class="fas fa-download"></i></i> Descargar Conjunto de datos completo</button>
 </div><br>`
 
 html`<div id='button-container'>

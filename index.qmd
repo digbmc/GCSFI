@@ -4,6 +4,7 @@ lang: en
 body-classes: landing-page
 page-footer: false
 navbar: false
+format: false
 ---
 <div class="lang-button-container"><a type="button" class="btn btn-primary" id="langswitch" href=es/index.qmd>Español</a></div>
 <br>

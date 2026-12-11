@@ -285,9 +285,10 @@ body.landing-page .footer {
 }
 
 body.landing-page .title {
-	margin: 4rem;
+	margin-top: 4rem;
+	margin-bottom: 6rem;
 }
 
 body.landing-page .lang-button-container{ 
-	margin-top: 4rem;
+	margin-top: 2rem;
 }

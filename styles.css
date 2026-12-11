@@ -283,3 +283,7 @@ body.landing-page .heading{
 body.landing-page .footer {
 	display: none;
 }
+
+body.landing-page .title {
+	margin: 2rem;
+}

@@ -285,5 +285,9 @@ body.landing-page .footer {
 }
 
 body.landing-page .title {
-	margin: 2rem;
+	margin: 4rem;
+}
+
+body.landing-page .lang-button-containter {
+	margin: 4rem
 }

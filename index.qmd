@@ -6,7 +6,8 @@ navbar: false
 website:
   page-footer: false
 format:
-    include-before-body: alt-header.html
+  html:
+    include-before-body: false
 ---
 <div class="lang-button-container"><a type="button" class="btn btn-primary" id="langswitch" href=es/index.qmd>Español</a></div>
 <br>

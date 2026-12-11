@@ -276,6 +276,6 @@ h2, .h2 {
 }
 }
 
-.landing-page{
-	
+body.landing-page .heading{
+	display: none;
 }

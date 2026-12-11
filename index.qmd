@@ -1,5 +1,4 @@
 ---
-title: "Hispanic Caribbean Short Fiction"
 lang: en
 body-classes: landing-page
 navbar: false

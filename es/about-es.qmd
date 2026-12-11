@@ -29,7 +29,7 @@ lang: es
 
 <div class="team-member"><h3>Alice McGrath</h3> Jefa técnica. </div>
 
-<div class="team-member"><h3>Tallulah Stone</h3>Asistente de investigación digital.</div>
+<div class="team-member"><h3>Tallulah Stone</h3>. Tallulah Devi Stone, está en su segundo año en Bryn Mawr College y planea especializarse en psicología. Durante el otoño 2026, ejerció el rol de Asistente de investigación digital de GCSFI.</div>
 
 <div class="team-member"><h3>Annika Bergstrom</h3>Gerente y programadora. </div>
 

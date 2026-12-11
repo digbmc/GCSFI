@@ -7,8 +7,8 @@ navbar: false
 <h1> to the Greater Carribean Short Fiction Index</h1>
 <br>
 <br>
-<div class="lang-button-container"><a type="button" class="btn btn-primary" id="langswitch" href=es/index.qmd>Español</a></div>
+<div class="lang-button-container"><a type="button" class="btn btn-primary" id="langswitch" href="es/">Español</a></div>
 <br>
 
-<div class="lang-button-container"><a type="button" class="btn btn-primary" id="langswitch" href=en/index.qmd>English</a></div>
+<div class="lang-button-container"><a type="button" class="btn btn-primary" id="langswitch" href="en/">English</a></div>
 <br>

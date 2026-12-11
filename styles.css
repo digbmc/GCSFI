@@ -279,3 +279,7 @@ h2, .h2 {
 body.landing-page .heading{
 	display: none;
 }
+
+body.landing-page .footer {
+	display: none;
+}

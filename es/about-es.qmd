@@ -27,7 +27,7 @@ lang: es
     <h1>Equipo</h1>
 <div class="team-member"><h3>Josue Chavez</h3> Josué Chávez es Jefe del Proyecto GCSFI. Es Profesor Asistente Visitante de Español en Bryn Mawr College. Completó su doctorado en Estudios Hispánicos en la Universidad de Pennsylvania. Investiga la relación entre forma literaraia y transiciones sociohistoricas en Centroamérica y el Caribe en un contexto global. </div>
 
-<div class="team-member"><h3>Alice McGrath</h3> Jefa técnica. </div>
+<div class="team-member"><h3>Alice McGrath</h3> Alice McGrath es especialista sénior en investigación digital en el departamento de Servicios Bibliotecarios y de Tecnologías de la Información del Bryn Mawr College. Es doctora en Literatura en inglés y le encanta trabajar en proyectos de datos relacionados con las humanidades como este. </div>
 
 <div class="team-member"><h3>Tallulah Stone</h3>. Tallulah Devi Stone, está en su segundo año en Bryn Mawr College y planea especializarse en psicología. Durante el otoño 2026, ejerció el rol de Asistente de investigación digital de GCSFI.</div>
 

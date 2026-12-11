@@ -25,56 +25,56 @@ generateTabulatorTableFromCSV(
 
   {
     displayedColumns: [
-      "Title", 
-      "Page #",
-      "Venue", 
-      "Venue Editor",
+      "Título", 
+      "# de página",
+      "Publicación", 
+      "Editor de la publicación",
       "Published in", 
-      "Issue #",
-      "Year", 
-      "Author Name (first last as published)",
-      "Nationality or Associated Country", 
-      "Gender",
-      "Plot Description", 
+      "Número de revista",
+      "Año", 
+      "Nombre del autor (nombre y apellido según su publicación)",
+      "Nacionalidad o país relevante", 
+      "Género",
+      "Descripción de la trama", 
       "Palabras clave",  
-      "Scene setting",
-      "Characters",
+      "Ambientación",
+      "Personajes",
       "Diegetic level",
       "Anachronisms",
-      "Issue URL",
+      "URL del número de la revista",
              // columns to show (in order)
       
     ],
 
 columnWidths: {
-    "Plot Description": "30px",
-    "Title": "20px",
-     "Author Name (first last as published)": "15px",
-    "Nationality or Associated Country": "15px",
+    "Descripción de la trama": "30px",
+    "Título": "20px",
+     "Nombre del autor (nombre y apellido según su publicación)": "15px",
+    "Nacionalidad o país relevante": "15px",
     "Palabras clave" : "30px",
-    "Characters" : "30px",
-    "Issue URL": "15px",
+    "Personajes" : "30px",
+    "URL del número de la revista": "15px",
     // Add others if you want
   },
     numericColumns: [
-      "Year", 
-      "Page #",
-      "Issue #"],       // columns to treat as numbers (enables range filters)
+      "Año", 
+      "# de página",
+      "Número de revista"],       // columns to treat as numbers (enables range filters)
 
     categoryColumns: [
-      "Venue",
+      "Publicación",
       "Published in",
-      "Gender", 
+      "Género", 
       "Diegetic level",
       "Anachronisms",
-      "Nationality or Associated Country"
+      "Nacionalidad o país relevante"
      ],      // columns to treat as categories (enables dropdown filters)
     
     linkColumns: [
-      "Issue URL"
+      "Número de revista"
     ],
 
-    sortColumns: ["Venue"],          // default sort column(s)
+    sortColumns: ["Publicación"],          // default sort column(s)
     sortOrders: ["asc"],                 // "asc" or "desc" for each sort column
     
   }

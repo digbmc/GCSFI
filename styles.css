@@ -292,3 +292,8 @@ body.landing-page .title {
 body.landing-page .lang-button-container{ 
 	margin-top: 2rem;
 }
+
+#quarto-document-content > h1:nth-child(3){
+	text-align: center;
+  	font-family: "Special Gothic Condensed One", sans-serif;
+}

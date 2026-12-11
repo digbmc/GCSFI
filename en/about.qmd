@@ -27,9 +27,9 @@ In terms of the process for creating the Index, the project lead, Dr. Josué Cha
     <h1>Team</h1>
 <div class="team-member"><h3>Josue Chavez</h3> Project Lead for the GCSFI and Visiting Assistant Professor of Spanish at Bryn Mawr College. He earned his PhD in Hispanic Studies from the University of Pennsylvania. He researches the relationship between literary form and sociohistorical transitions in Central America and the Caribbean in a global context. </div>
 
-<div class="team-member"><h3>Alice McGrath</h3> Technical Lead and Senior Digital Scholarship Specialist at Bryn Mawr College. </div>
+<div class="team-member"><h3>Alice McGrath</h3> Technical Lead and Senior Digital Scholarship Specialist at Bryn Mawr College. Alice McGrath is the Senior Digital Scholarship Specialist in Library & Information Technology Services at Bryn Mawr College. She has a Ph.D. in English Literature and loves working on humanities data projects like this one.</div>
 
-<div class="team-member"><h3>Tallulah Stone</h3> Digital Scholarship Project Assistant.</div>
+<div class="team-member"><h3>Tallulah Stone</h3> Digital Scholarship Project Assistant. Tallulah Devi Stone, is a sophomore and perspective psychology major at Bryn Mawr. Their role was as the Digital Scholarship Project Assistant.</div>
 
 <div class="team-member"><h3>Annika Bergstrom</h3> Project Manager & Developer.</div>
 

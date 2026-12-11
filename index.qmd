@@ -7,7 +7,7 @@ website:
   page-footer: false
 format:
   html:
-    include-before-body: []
+    include-before-body: alt-header.html
 ---
 <div class="lang-button-container"><a type="button" class="btn btn-primary" id="langswitch" href=es/index.qmd>Español</a></div>
 <br>

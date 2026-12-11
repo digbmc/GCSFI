@@ -5,7 +5,6 @@ body-classes: landing-page
 navbar: false
 website:
   page-footer: false
-    left: 
 format:
   html:
     include-before-body: []

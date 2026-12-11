@@ -12,7 +12,7 @@ The **Greater Caribbean Short Fiction Index** is a descriptive metadata project 
 The Index includes bibliographic metadata about the periodical, issue, and story as well as information about author identity such as gender, nationality, and VIAF or Wikidata ID (if known). In addition, the Index registers brief plot summaries, as well as attributes related to literary form, such as diegetic levels and the relationship between story time and narrative time, and thematic keywords for each story. All metadata is curated and reviewed by the project team. We hope the dataset can encourage further study into the short story in the Caribbean Basin, be it through data visualizations, greater awareness about its tropes and practitioners, or inclusion of the texts in syllabi and reading lists.  
 
 <div class="button-container">
-<a type="button" class="btn btn-outline-primary" href=en/dataset.qmd>See the Dataset</a>
+<a type="button" class="btn btn-outline-primary" href=dataset.qmd>See the Dataset</a>
 
-<a type="button" class="btn btn-outline-primary" href=en/about.qmd>Read More About the Project</a>
+<a type="button" class="btn btn-outline-primary" href=about.qmd>Read More About the Project</a>
 </div>

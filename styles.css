@@ -288,6 +288,6 @@ body.landing-page .title {
 	margin: 4rem;
 }
 
-body.landing-page .div.lang-button-container {
-	margin: 4rem;
+body.landing-page .lang-button-container{ 
+	top-margin: 4rem;
 }

@@ -31,7 +31,7 @@ In terms of the process for creating the Index, the project lead, Dr. Josué Cha
 
 <div class="team-member"><h3>Tallulah Stone</h3> Digital Scholarship Project Assistant. Tallulah Devi Stone, is a sophomore and perspective psychology major at Bryn Mawr. Their role was as the Digital Scholarship Project Assistant.</div>
 
-<div class="team-member"><h3>Annika Bergstrom</h3> Project Manager & Developer.</div>
+<div class="team-member"><h3>Annika Bergstrom</h3> Project Manager & Developer. Annika Bergstrom is an Educational and Scholarly Technology Assistant at Bryn Mawr College. They graduated from Bryn Mawr with a degree in English Literature and Classics, and they are passionate about new approaches to Humanities research and communication. </div>
 
 <div class="team-member"><h3>Lila Chanas</h3> Lila Chanas 28' is a student at Bryn Mawr College majoring in Spanish and Political Science. She is grateful de haber conseguido investigar the contemporary literature of the Caribbean, an effort she considers incredibly imporant and integral for the diaspora of spanish literature.</div>
 

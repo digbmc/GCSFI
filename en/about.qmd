@@ -72,3 +72,5 @@ In terms of the process for creating the Index, the project lead, Dr. Josué Cha
 *Vórtice: Letras, Artes y Ciencias* (1927), edited by Emilio R. Delgado. La Colección Puertorriqueña, 2020, issuu.com/coleccionpuertorriquena/stacks/a472429a6d874685bd2a46d3c50726d3?ps=28 
 
 </section>
+<h2>AI Disclosure</h2>
+Claude 5.5 (Sonnet) and Chat GPT 6.1 (Sol) were used for some troubleshooting of this site. Claude 5.5 (Sonnet) additionally assisted in accessability related development. 

@@ -110,6 +110,8 @@ This is a bilingual dataset. Entries are in Spanish as much as is possible, thou
 
 The dataset depicted in the above viewer is generated from a larger file, which can be viewed by downloading the full data. Certain columns were excluded from the web version of this dataset for ease of use and veiwing. If you are interested in viewing the month and day of publication, accessing the Wikidata or VIAF URL for each author, or accessing additional metadata from each source used, you can do so by downloading the full data CSV. 
 
+The columns have each been given a starting view width for ease of navigation. At times, this may cut off information. If you wish to expand a column, do so by clicking and dragging on the edge of each column. 
+
 Each column can be used to sort or filter the data. When attempting to filter data, pay attention to the langauge of the column as well as the spelling, capitalization, and any accents. 
 
 ## Columns 

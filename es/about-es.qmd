@@ -31,7 +31,7 @@ lang: es
 
 <div class="team-member"><h3>Tallulah Stone</h3> Tallulah Devi Stone, está en su segundo año en Bryn Mawr College y planea especializarse en psicología. Durante el otoño 2026, ejerció el rol de Asistente de investigación digital de GCSFI.</div>
 
-<div class="team-member"><h3>Annika Bergstrom</h3>Gerente y programadora. </div>
+<div class="team-member"><h3>Annika Bergstrom</h3>Gerente y programadora. Annika Bergstrom es una Asistente de Technología Educativo y Intelectual en Bryn Mawr College. Se graduó de Bryn Mawr con un especialidad en la Literatura y los Clásicos, y es apasionada por las maneras nuevas de investigación en humanidades.</div>
 
 <div class="team-member"><h3>Lila Chanas</h3> Lila Chanas 28' es una estudiante de Bryn Mawr con especialización en español y ciencias políticas. Ella está agradecida de haber conseguido investigar la literatura actual del Caribe, un esfuerzo que considera increíblemente importante e integral para la diáspora de la literatura en español.</div>
 

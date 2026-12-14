@@ -75,3 +75,6 @@ lang: es
  
 
 </section>
+
+<h2>Divulgación de AI</h2>
+Claude 5.5 (Sonnet) y Chat GPT 6.1 (Sol) fue usada para diagnóstico de averías para este sitio. Claude 5.5 (Sonnet) ayudó con un poco de desarrollo informático para accesibilidad además. 

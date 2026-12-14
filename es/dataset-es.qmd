@@ -110,6 +110,8 @@ En esta página se puede ver el conjunto de datos de forma limitada. Ciertas col
 
 Para trabajar con el conjunto de datos completo, por ejemplo, para ver  enlaces de VIAF o Wikidata, o metadatos adicionales de las fuentes, recomendamos descargarlo. Si se descarga, pedimos que se tome en cuenta el hecho que este conjunto de datos es un trabajo en proceso. La versión del conjunto de datos se registra en el titulo del archivo al descargarlo. 
 
+A cada columna se le dio un inicial ancho de visto para facilidad de navegación. Es posible que esto puede restringir la informacion de columna. Si quieres expandir una columna, puedes hacer clic y arrastrar en el borde de columna. 
+
 En esta ventana, cada columna puede usarse para filtrar o ordenar los datos. Si se intenta filtrar los datos, hay que prestarle atención al idioma de la columna, así como a la ortografía, el uso de mayúsculas y los acentos.
 
 ## Las Columnas 

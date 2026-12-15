@@ -83,6 +83,38 @@ columnWidths: {
 
 :::{#my-table style="width: 80vw; height: 2000px; align: center;"} 
 :::
+
+```{=html}
+<script>
+(function () {
+  const isEs = (document.documentElement.lang || "").startsWith("es");
+  const prefix = isEs ? "Filtrar" : "Filter";
+  let queued = false;
+
+  function labelFilters() {
+    queued = false;
+    document.querySelectorAll("#my-table .tabulator-col").forEach(col => {
+      const title = col.querySelector(".tabulator-col-title")?.textContent.trim();
+      if (!title) return;
+      col.querySelectorAll(".tabulator-header-filter input").forEach(input => {
+        // Accessible name for screen readers (invisible)
+        input.setAttribute("aria-label", `${prefix}: ${title}`);
+        // Visible hint inside the box, only where the viewer left it empty
+        if (!input.placeholder) input.placeholder = `${prefix} ${title}`;
+      });
+    });
+  }
+
+  // Tabulator renders asynchronously, so watch for it to finish
+  new MutationObserver(() => {
+    if (!queued) { queued = true; requestAnimationFrame(labelFilters); }
+  }).observe(document.body, { childList: true, subtree: true });
+
+  labelFilters();
+})();
+</script>
+```
+
 <br>
 
 ```{ojs}

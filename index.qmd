@@ -1,5 +1,5 @@
 ---
-title: Bienvenido! Welcome!
+title: Bienvenido! ¡Welcome!
 lang: en
 body-classes: landing-page
 navbar: false
